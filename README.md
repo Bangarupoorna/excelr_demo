@@ -1,4 +1,4 @@
 # excelr_demo
-This is my first repositor
+This is my first repositorys
 <br>
 Author - Bangarupurna
